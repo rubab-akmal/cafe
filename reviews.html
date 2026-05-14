@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reviews - The Velvet Bean Cafe</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-logo">The Velvet Bean</div>
+        <ul class="nav-links">
+    <li><a href="index.html" class="active">Home</a></li>
+    <li><a href="menu.html">Menu</a></li>
+    <li><a href="reservation.html">Book Table</a></li>
+    <li><a href="reviews.html">Reviews</a></li>
+</ul>
+    </nav>
+
+    <section class="reviews-header">
+        <span class="subheading">Kind Words</span>
+        <h1>Love From Our <span class="highlight-pink">Guests</span></h1>
+    </section>
+
+    <section class="reviews-section">
+        <div class="reviews-container" id="reviews-list">
+            <div class="review-card">
+                <div class="stars">★★★★★</div>
+                <p class="review-text">"The Rose Petal Latte is an absolute dream! The aesthetics are so Pinterest-worthy, perfect place to study or relax."</p>
+                <h4 class="review-author">- Rukhsar Malik</h4>
+            </div>
+            <div class="review-card">
+                <div class="stars">★★★★★</div>
+                <p class="review-text">"Everything about this cafe feels like a warm hug. The vanilla cold foam brew is flawless and the staff is lovely."</p>
+                <h4 class="review-author">- Ahmed</h4>
+            </div>
+            <div class="review-card">
+                <div class="stars">★★★★☆</div>
+                <p class="review-text">"Amazing pastries! The almond butter croissant was super flaky. Highly recommend for quiet weekend brunches."</p>
+                <h4 class="review-author">- Saima</h4>
+            </div>
+        </div>
+    </section>
+
+    <section class="feedback-form-section">
+        <div class="form-wrapper">
+            <h3>Share Your Experience</h3>
+            <p class="form-desc" style="margin-bottom:15px;">Your feedback fills our hearts with joy.</p>
+            
+            <form id="feedback-form">
+                <div class="input-group">
+                    <label for="review-name">Your Name</label>
+                    <input type="text" id="review-name" placeholder="Enter your name" required>
+                </div>
+                <div class="input-group">
+                    <label for="review-rating">Rating</label>
+                    <select id="review-rating" required>
+                        <option value="5">★★★★★ (5 Stars)</option>
+                        <option value="4">★★★★☆ (4 Stars)</option>
+                        <option value="3">★★★☆☆ (3 Stars)</option>
+                    </select>
+                </div>
+                <div class="input-group">
+                    <label for="review-msg">Your Review</label>
+                    <textarea id="review-msg" rows="3" placeholder="What did you love about us?" required></textarea>
+                </div>
+                <button type="submit" class="btn-submit">Post Review ✨</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 The Velvet Bean Cafe. Crafted for dreamy souls. | Developed by Rubab Akmal (BIT-24F-024)</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

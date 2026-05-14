@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu - The Velvet Bean Cafe</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-logo">The Velvet Bean</div>
+       <ul class="nav-links">
+    <li><a href="index.html" class="active">Home</a></li>
+    <li><a href="menu.html">Menu</a></li>
+    <li><a href="reservation.html">Book Table</a></li>
+    <li><a href="reviews.html">Reviews</a></li>
+</ul>
+    </nav>
+
+    <section class="menu-header">
+        <span class="subheading">Handcrafted Delights</span>
+        <h1>Our Artisanal <span class="highlight-pink">Menu</span></h1>
+    </section>
+
+    <div class="filter-container">
+        <button class="filter-btn active" data-filter="all">All Items</button>
+        <button class="filter-btn" data-filter="coffee">Coffee/Matcha</button>
+        <button class="filter-btn" data-filter="bakery">Bakery</button>
+        <button class="filter-btn" data-filter="desserts">Desserts</button>
+    </div>
+
+    <section class="menu-section">
+        <div class="cards-container" id="menu-grid">
+            
+            <div class="product-card menu-item" data-category="coffee">
+                <div class="card-img-box">
+                    <img src="./images/latte.jpg" alt="Rose Petal Latte">
+                </div>
+                <div class="card-info">
+                    <div class="title-price-row">
+                        <h3>Rose Petal Latte</h3>
+                        <span class="price">$5.50</span>
+                    </div>
+                    <p>Organic espresso, steamed milk, and aromatic rose infusion.</p>
+                </div>
+            </div>
+
+            <div class="product-card menu-item" data-category="coffee">
+                <div class="card-img-box">
+                    <img src="./images/matcha.jpg" alt="Sage Green Matcha">
+                </div>
+                <div class="card-info">
+                    <div class="title-price-row">
+                        <h3>Sage Green Matcha</h3>
+                        <span class="price">$6.00</span>
+                    </div>
+                    <p>Ceremonial grade matcha whisked with creamy oat milk.</p>
+                </div>
+            </div>
+
+            <div class="product-card menu-item" data-category="coffee">
+                <div class="card-img-box">
+                    <img src="./images/lavender.jpg" alt="Lavender Mocha">
+                </div>
+                <div class="card-info">
+                    <div class="title-price-row">
+                        <h3>Lavender Mocha</h3>
+                        <span class="price">$5.80</span>
+                    </div>
+                    <p>Rich espresso with white chocolate syrup and a hint of organic lavender.</p>
+                </div>
+            </div>
+
+            <div class="product-card menu-item" data-category="coffee">
+                <div class="card-img-box">
+                    <span class="badge-pill bestseller-badge">TRENDING</span>
+                    <img src="./images/Vanilla Cold Foam.jpg" alt="Iced Vanilla Cream">
+                </div>
+                <div class="card-info">
+                    <div class="title-price-row">
+                        <h3>Vanilla Cold Foam</h3>
+                        <span class="price">$6.20</span>
+                    </div>
+                    <p>Slow-steeped cold brew topped with a cloud of sweet vanilla cream.</p>
+                </div>
+            </div>
+
+
+            <div class="product-card menu-item" data-category="bakery">
+                <div class="card-img-box">
+                    <img src="./images/Almond Croissant.jpg" alt="Croissant">
+                </div>
+                <div class="card-info">
+                    <div class="title-price-row">
+                        <h3>Almond Croissant</h3>
+                        <span class="price">$4.20</span>
+                    </div>
+                    <p>Flaky, golden pastry filled with rich almond frangipane.</p>
+                </div>
+            </div>
+
+            <div class="product-card menu-item" data-category="bakery">
+                <div class="card-img-box">
+                    <img src="./images/Rustic Danish Toast.jpg" alt="Sourdough Bread">
+                </div>
+                <div class="card-info">
+                    <div class="title-price-row">
+                        <h3>Rustic Danish Toast</h3>
+                        <span class="price">$3.90</span>
+                    </div>
+                    <p>Freshly baked artisan toast served with organic honey butter.</p>
+                </div>
+            </div>
+
+            <div class="product-card menu-item" data-category="bakery">
+                <div class="card-img-box">
+                    <img src="./images/Pecan Cinnamon Roll.jpg" alt="Cinnamon Roll">
+                </div>
+                <div class="card-info">
+                    <div class="title-price-row">
+                        <h3>Pecan Cinnamon Roll</h3>
+                        <span class="price">$4.80</span>
+                    </div>
+                    <p>Warm, gooey cinnamon swirls topped with cream cheese glaze and pecans.</p>
+                </div>
+            </div>
+
+            <div class="product-card menu-item" data-category="bakery">
+                <div class="card-img-box">
+                    <img src="./images/Wildberry Scone.jpg" alt="Blueberry Scone">
+                </div>
+                <div class="card-info">
+                    <div class="title-price-row">
+                        <h3>Wildberry Scone</h3>
+                        <span class="price">$3.50</span>
+                    </div>
+                    <p>Crumbly British scone loaded with wild blueberries and sugar crystals.</p>
+                </div>
+            </div>
+
+
+            <div class="product-card menu-item" data-category="desserts">
+                <div class="card-img-box">
+                    <span class="badge-pill bestseller-badge">BESTSELLER</span>
+                    <img src="./images/brown bloom.jpg" alt="Lava Cake">
+                </div>
+                <div class="card-info">
+                    <div class="title-price-row">
+                        <h3>Berry Bloom Cake</h3>
+                        <span class="price">$7.50</span>
+                    </div>
+                    <p>Light sponge cake layered with fresh forest berries and cream.</p>
+                </div>
+            </div>
+
+            <div class="product-card menu-item" data-category="desserts">
+                <div class="card-img-box">
+                    <img src="./images/Vanilla Cheesecake.jpg" alt="Cheesecake">
+                </div>
+                <div class="card-info">
+                    <div class="title-price-row">
+                        <h3>Vanilla Cheesecake</h3>
+                        <span class="price">$6.80</span>
+                    </div>
+                    <p>Silky cream cheese on a graham crust, topped with edible flowers.</p>
+                </div>
+            </div>
+
+            <div class="product-card menu-item" data-category="desserts">
+                <div class="card-img-box">
+                    <img src="./images/Pink Velvet Donut.jpg" alt="Glazed Donuts">
+                </div>
+                <div class="card-info">
+                    <div class="title-price-row">
+                        <h3>Pink Velvet Donut</h3>
+                        <span class="price">$3.80</span>
+                    </div>
+                    <p>Fluffy brioche donut dipped in a natural strawberry white chocolate glaze.</p>
+                </div>
+            </div>
+
+            <div class="product-card menu-item" data-category="desserts">
+                <div class="card-img-box">
+                    <img src="./images/Earthy Fudge Cake.jpg" alt="Chocolate Fudge Cake">
+                </div>
+                <div class="card-info">
+                    <div class="title-price-row">
+                        <h3>Earthy Fudge Cake</h3>
+                        <span class="price">$7.00</span>
+                    </div>
+                    <p>Deep triple-chocolate fudge cake slice, decorated with fresh raspberries.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 The Velvet Bean Cafe. Crafted for dreamy souls. | Developed by Rubab Akmal (BIT-24F-024)</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
